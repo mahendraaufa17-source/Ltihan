@@ -1,0 +1,13 @@
+nama_lengkap = str(input("Masukkan nama lengkap: "))
+tempat_tanggallahir = str(input("Masukkan tempat tanggal lahir: "))
+tinggi_badan = float(input("Masukkan tinggi badan: "))
+umur = int(input("Masukkan umur: "))
+golongan_darah = str(input("Masukkan golongan darah: "))
+alamat_rumah = str(input("Masukkan alamat rumah: "))
+
+print("Nama saya adalah: ", nama_lengkap)
+print("Saya lahir di: ", tempat_tanggallahir)
+print("Saya memiliki tinggi badan: ", tinggi_badan, " cm")
+print("Umur saya adalah: ", umur, " tahun")
+print("Golongan darah saya adalah: ", golongan_darah)
+print("Alamat rumah saya adalah: ", alamat_rumah)
